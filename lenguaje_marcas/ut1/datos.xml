@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ofertaFormativa>
+    <modulo nombre="Postureo">
+        <requisitos>Conocimientos básicos de informática</requisitos>
+        <unidad titulo="Postureo">
+            <horas>10</horas>
+            <resultado>Estado zen constante</resultado>
+        </unidad>
+        <unidad titulo="Capi-lates">
+            <horas>15</horas>
+            <resultado>Obtener la forma perfecta</resultado>
+        </unidad>
+        <unidad titulo="Discurso y diplomacia">
+            <horas>15</horas>
+            <resultado>Carisma natural</resultado>
+        </unidad>
+    </modulo>
+</ofertaFormativa>

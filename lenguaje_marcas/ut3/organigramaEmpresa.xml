@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empresa xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="organigramaEmpresa.xsd">
+    <ceo>
+        <departamento nombre="Contabilidad">
+        </departamento>
+        <departamento nombre="Recursos Humanos">
+        </departamento>
+        <departamento nombre="Marketing">
+        </departamento>
+        <departamento nombre="Equipo de Desarrollo">
+            <subdepartamento nombre="Frontend" />
+            <subdepartamento nombre="Backend" />
+            <subdepartamento nombre="QA/Testing" />
+            <subdepartamento nombre="Diseño UI/UX" />
+            <subdepartamento nombre="Dev Ops" />
+        </departamento>
+    </ceo>
+</empresa>
